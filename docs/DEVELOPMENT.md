@@ -1,6 +1,6 @@
 # 소스 수정과 빌드
 
-이 폴더는 생기부 쓰는 순식이 **v0.4.2-beta**의 수정 가능한 개발 소스입니다. 배포용 EXE·로컬 실행 ZIP과 용도가 다릅니다. 이용 조건은 프로젝트 루트의 LICENSE.md를 확인하세요. 개인 수정과 무료 재배포를 허용하며, 수정본은 원저작자의 공식 배포본으로 오인되지 않도록 표시해야 합니다.
+이 폴더는 생기부 쓰는 순식이 **v0.4.3-beta**의 수정 가능한 개발 소스입니다. 배포용 EXE·로컬 실행 ZIP과 용도가 다릅니다. 이용 조건은 프로젝트 루트의 LICENSE.md를 확인하세요. 개인 수정과 무료 재배포를 허용하며, 수정본은 원저작자의 공식 배포본으로 오인되지 않도록 표시해야 합니다.
 
 ## 1. 소스에 포함한 것
 
@@ -76,6 +76,12 @@ pnpm package:windows --output-dir ./work/release
 ```
 
 첫 명령은 로컬 플러그인 ZIP을, 둘째 명령은 그 ZIP을 포함한 Windows 설치 EXE를 만듭니다. Windows x64 설치기 빌드는 Windows x64 컴퓨터와 scripts/windows-installer/build.mjs가 사용하는 .NET Framework C# 컴파일러가 필요합니다. Node.js 및 PDF·이미지 판독 도구를 설치 EXE에 포함하므로 빌드하는 Node의 플랫폼도 확인하세요.
+
+Windows EXE 빌드는 완성된 EXE를 별도 테스트 프로필에 설치하고 재설치·자료 보존·캐시 이동 후 실행을 검사합니다. 실제 Codex 로더 검사도 함께 실행하려면 빌드 전에 `SOONSIK_TEST_CODEX`에 Codex 실행 파일 경로를 지정합니다. 이미 만든 EXE는 `SOONSIK_TEST_INSTALLER`에 그 경로를 지정하고 `pnpm test:installer`로 검사할 수 있습니다. 테스트 자료는 임시 폴더의 `soonsigi-tests`에 만듭니다. `SOONSIK_TEST_ROOT`로 다른 테스트 전용 폴더를 지정할 수 있습니다.
+
+이 수정 작업의 PC에서는 Enterprise Code Integrity 정책이 새 경로의 unsigned `skia.win32-x64-msvc.node` 로드를 차단했습니다. 정책을 변경하지 않았으며, 기존에 허용된 판독 도구를 사용해 Codex 로더 회귀 검사를 별도로 수행했습니다. `--skip-install-test`는 이처럼 설치 검사가 차단된 환경에서 검토용 EXE를 만들 때만 사용하며, 빌드 보고서에 `installerSmokeTestPassed: false`를 남깁니다. 새 PC 설치 검증이 통과했다는 뜻이 아닙니다.
+
+Agent Plugins 형식의 `mcp.json`에서 실행 명령은 `node` 같은 실행 파일 이름 또는 플러그인 내부의 `./` 경로여야 합니다. Windows 설치본은 `./bin/node.exe`를 사용하고 작업 폴더와 스크립트 경로에 `${PLUGIN_ROOT}`를 유지해야 합니다. 절대 `command`나 절대 `cwd`는 Node 직접 실행 검사에 통과하더라도 Codex에서 거부됩니다.
 
 웹용 개발·프로덕션 빌드는 pnpm build와 pnpm start를 사용합니다. GPT의 실제 연결·판독·작성 품질은 Work·Codex에서 별도로 확인해야 합니다.
 

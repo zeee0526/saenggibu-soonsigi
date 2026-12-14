@@ -1,8 +1,10 @@
 # 생기부 쓰는 순식이
 
-**v0.4.2-beta**
+**v0.4.3-beta**
 
-[Windows 설치 파일](https://github.com/zeee0526/saenggibu-soonsigi/releases/download/v0.4.2-beta/soonsigi-setup-0.4.2-beta-win-x64.exe) · [수정 가능한 소스 ZIP](https://github.com/zeee0526/saenggibu-soonsigi/releases/download/v0.4.2-beta/soonsigi-0.4.2-beta-source.zip)
+Codex 자동 설치·활성화 연결을 수정한 사전 배포입니다. 현재 PC의 업그레이드와 도구 연결은 검증했으며, 완전 신규 설치 검증은 남아 있습니다. [수정 내용과 검증 범위](docs/INSTALLER_FIX.md)를 확인하세요.
+
+[Windows 설치 파일](https://github.com/zeee0526/saenggibu-soonsigi/releases/download/v0.4.3-beta/soonsigi-setup-0.4.3-beta-win-x64.exe) · [수정 가능한 소스 ZIP](https://github.com/zeee0526/saenggibu-soonsigi/releases/download/v0.4.3-beta/soonsigi-0.4.3-beta-source.zip)
 
 설치·실행은 Codex의 Local(이 컴퓨터) 새 대화를 권장합니다.
 
@@ -46,21 +48,21 @@ Codex에서 새 대화를 만들고 실행 위치를 **Local(이 컴퓨터)**로
 
 ### ① 설치 파일 받기
 
-이 GitHub 저장소의 **Releases**로 들어가 `v0.4.2-beta`의 첨부 파일을 펼칩니다. 다음 파일을 내려받으세요.
+이 GitHub 저장소의 **Releases**로 들어가 `v0.4.3-beta`의 첨부 파일을 펼칩니다. 다음 파일을 내려받으세요.
 
 | 파일 | 용도 |
 | --- | --- |
-| `soonsigi-setup-0.4.2-beta-win-x64.exe` | Windows 간편 설치 파일. 일반 사용자는 이 파일을 받으면 됩니다. |
+| `soonsigi-setup-0.4.3-beta-win-x64.exe` | Windows 간편 설치 파일. 일반 사용자는 이 파일을 받으면 됩니다. |
 | `설치-먼저읽기.txt` | 설치 순서를 짧게 정리한 안내입니다. |
 | `.sha256` 파일 | 설치 파일을 확인할 때 쓰는 체크섬입니다. 실행하는 파일이 아닙니다. |
-| `soonsigi-0.4.2-beta-local.zip` | 수동으로 연결하는 사용자를 위한 로컬 플러그인 묶음입니다. EXE로 설치했다면 추가로 받을 필요가 없습니다. |
+| `soonsigi-0.4.3-beta-local.zip` | 수동으로 연결하는 사용자를 위한 로컬 플러그인 묶음입니다. EXE로 설치했다면 추가로 받을 필요가 없습니다. |
 
 GitHub가 자동으로 제공하는 **Source code (zip)**와 순식이 설치 EXE는 서로 다른 파일입니다. 간편 설치에는 이름에 `setup`이 들어간 EXE를 선택하세요.
 
 ### ② 앱을 종료하고 설치하기
 
 1. 사용 중인 Work·Codex 데스크톱 앱을 완전히 종료합니다.
-2. 내려받은 `soonsigi-setup-0.4.2-beta-win-x64.exe`를 실행합니다.
+2. 내려받은 `soonsigi-setup-0.4.3-beta-win-x64.exe`를 실행합니다.
 3. 설치창에서 **설치**를 누릅니다.
 4. 완료될 때까지 기다린 뒤 설치창을 닫습니다.
 

@@ -2,13 +2,13 @@
 
 ## 설치 파일과 소스 파일을 구분하세요
 
-- soonsigi-setup-0.4.2-beta-win-x64.exe: 일반 사용자 설치용. Releases에 첨부합니다.
-- soonsigi-0.4.2-beta-source.zip: 화면·기능까지 수정할 수 있는 소스입니다. Releases에 그대로 첨부하면 누구나 소스를 내려받아 수정할 수 있습니다.
+- soonsigi-setup-0.4.3-beta-win-x64.exe: 일반 사용자 설치용. Releases에 첨부합니다.
+- soonsigi-0.4.3-beta-source.zip: 화면·기능까지 수정할 수 있는 소스입니다. Releases에 그대로 첨부하면 누구나 소스를 내려받아 수정할 수 있습니다.
 - GitHub의 Code 탭에서도 코드를 읽고 수정 제안을 받으려면 이 소스 ZIP을 압축 해제해 안의 파일·폴더를 저장소에 올립니다.
 
 ## 브라우저에서 올리기
 
-1. ZIP을 압축 해제하고 soonsigi-0.4.2-beta-source 폴더를 엽니다.
+1. ZIP을 압축 해제하고 soonsigi-0.4.3-beta-source 폴더를 엽니다.
 2. GitHub 저장소의 첫 화면에서 Add file → Upload files를 누릅니다.
 3. 먼저 README.md, LICENSE.md, package.json 등 최상위 파일들을 올립니다. Windows 탐색기에서 숨김 항목을 켜면 .gitignore, .npmrc, .env.example도 볼 수 있습니다. 여기의 .env.example 값은 비어 있는 설명용 예시입니다.
 4. 다음으로 app, lib, components, hooks, scripts, tests, public, presets, skills, docs 폴더를 차례로 올립니다. 각각 저장소 첫 화면에서 드래그하면 폴더 구조가 유지됩니다.
